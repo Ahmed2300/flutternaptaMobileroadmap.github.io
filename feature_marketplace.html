@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropCare (نبتة) | السوق</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1><i class="fas fa-leaf"></i> CropCare</h1>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="nav-link"><i class="fas fa-fw fa-info-circle"></i> نظرة عامة</a></li>
+                <li><a href="tech_stack.html" class="nav-link"><i class="fas fa-fw fa-cogs"></i> التقنيات المستخدمة</a></li>
+                <li>
+                    <a href="#" class="nav-link active"><i class="fas fa-fw fa-star"></i> الميزات الأساسية</a>
+                    <ul class="sub-menu">
+                        <li><a href="feature_ai_diagnosis.html" class="nav-link"><i class="fas fa-fw fa-camera"></i> التشخيص بالذكاء الاصطناعي</a></li>
+                        <li><a href="feature_community.html" class="nav-link"><i class="fas fa-fw fa-users"></i> منتدى المجتمع</a></li>
+                        <li><a href="feature_marketplace.html" class="nav-link active"><i class="fas fa-fw fa-store"></i> السوق</a></li>
+                        <li><a href="feature_profile.html" class="nav-link"><i class="fas fa-fw fa-user"></i> ملف المستخدم</a></li>
+                    </ul>
+                </li>
+                <li><a href="monetization.html" class="nav-link"><i class="fas fa-fw fa-credit-card"></i> تحقيق الدخل</a></li>
+                <li><a href="ui_ux.html" class="nav-link"><i class="fas fa-fw fa-palette"></i> مبادئ التصميم</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2>السوق</h2>
+            <p>منصة متكاملة لشراء وبيع المنتجات الزراعية</p>
+        </header>
+
+        <section>
+            <h3><i class="fas fa-lightbulb"></i> وصف الميزة</h3>
+            <p>
+                يوفر السوق داخل تطبيق CropCare منصة للمستخدمين (البائعين) لعرض وبيع المنتجات الزراعية مثل البذور والأسمدة والأدوات والمعدات. كما يتيح للمستخدمين (المشترين) تصفح هذه المنتجات، والبحث عنها، وشرائها مباشرة من خلال التطبيق. يهدف السوق إلى ربط المنتجين والمستهلكين في قطاع الزراعة والبستنة.
+            </p>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-mobile-alt"></i> كيف ستعمل على الموبايل (تجربة المستخدم)</h3>
+            <p>
+                سيتم تصميم السوق ليكون سهل التصفح والشراء، مع عملية دفع آمنة ومبسطة.
+            </p>
+            <h5>خطوات الاستخدام التفصيلية:</h5>
+            <ul class="user-flow">
+                <li><strong>الوصول إلى السوق:</strong> يمكن للمستخدمين الوصول إلى السوق عبر علامة تبويب مخصصة في شريط التنقل السفلي.</li>
+                <li><strong>تصفح المنتجات:</strong> ستعرض الشاشة الرئيسية للسوق المنتجات في تخطيط شبكي جذاب (Grid Layout) مع صور عالية الجودة، وأسعار، ومعلومات أساسية. يمكن تصفح المنتجات حسب الفئة أو المنتجات المميزة.</li>
+                <li><strong>البحث والتصفية:</strong> ستتوفر وظائف بحث قوية وفلاتر متقدمة (مثل السعر، الفئة، البائع، التقييم) لمساعدة المستخدمين في العثور على المنتجات المطلوبة.</li>
+                <li><strong>صفحة تفاصيل المنتج:</strong> عند النقر على منتج، ستعرض صفحة تفاصيل المنتج صورًا متعددة، وصفًا شاملاً، معلومات البائع، التقييمات والمراجعات، وخيار إضافة المنتج إلى سلة التسوق.</li>
+                <li><strong>سلة التسوق:</strong> يمكن للمستخدمين إضافة منتجات متعددة إلى سلة التسوق الخاصة بهم، ومراجعة الطلب، وتعديل الكميات قبل الشراء.</li>
+                <li><strong>عملية الدفع:</strong> سيتم تبسيط عملية الدفع لتكون سريعة وآمنة، مع خيارات دفع متعددة (مثل PayPal).</li>
+                <li><strong>لوحة تحكم البائع:</strong> سيكون لدى البائعين لوحة تحكم مخصصة داخل التطبيق لإدارة منتجاتهم (إضافة، تعديل، حذف)، وتتبع الطلبات، وعرض الإحصائيات.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-cogs"></i> كيفية التنفيذ والأدوات المستخدمة</h3>
+            <p>
+                يتطلب تنفيذ السوق استخدام Firebase Firestore لتخزين بيانات المنتجات والطلبات، و Firebase Storage لصور المنتجات، وتكامل PayPal للمدفوعات.
+            </p>
+            <h5>التنفيذ:</h5>
+            <ul>
+                <li><strong>الواجهة الأمامية (Flutter):</strong>
+                    <ul>
+                        <li>بناء واجهات المستخدم لتصفح المنتجات، صفحة تفاصيل المنتج، سلة التسوق، وشاشات الدفع باستخدام ودجات Flutter.</li>
+                        <li>استخدام <code>cloud_firestore</code> لجلب وعرض بيانات المنتجات، وإدارة سلة التسوق، وإنشاء الطلبات.</li>
+                        <li>استخدام <code>firebase_storage</code> لتحميل وعرض صور المنتجات.</li>
+                        <li>دمج PayPal SDK لمعالجة المدفوعات.</li>
+                        <li>تطوير لوحة تحكم البائع بواجهات لإدارة المنتجات والطلبات.</li>
+                    </ul>
+                </li>
+                <li><strong>الواجهة الخلفية (Firebase):</strong>
+                    <ul>
+                        <li><strong>Cloud Firestore:</strong> سيتم تخزين بيانات المنتجات، معلومات البائعين، الطلبات، وسجلات المعاملات.</li>
+                        <li><strong>Firebase Storage:</strong> لتخزين جميع صور المنتجات التي يرفعها البائعون.</li>
+                        <li><strong>Firebase Cloud Functions:</strong>
+                            <ul>
+                                <li>وظيفة لمعالجة المدفوعات الآمنة عبر PayPal API.</li>
+                                <li>وظيفة لإدارة المخزون وتحديث حالة الطلبات.</li>
+                                <li>وظيفة لحساب عمولات السوق.</li>
+                                <li>وظيفة لإرسال إشعارات للبائعين عند وجود طلبات جديدة أو تحديثات.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><strong>بوابة الدفع (PayPal):</strong>
+                    <ul>
+                        <li>تكامل PayPal SDK في Flutter للتعامل مع واجهة المستخدم لعملية الدفع.</li>
+                        <li>استخدام PayPal REST APIs من خلال Cloud Functions لمعالجة المعاملات على الواجهة الخلفية بشكل آمن.</li>
+                    </ul>
+                </li>
+            </ul>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Flutter SDK</li>
+                <li>Firebase SDK (Firestore, Storage, Cloud Functions)</li>
+                <li>PayPal SDK / REST APIs</li>
+                <li>حزم Flutter: <code>cloud_firestore</code>, <code>firebase_storage</code>, <code>image_picker</code> (للبائعين لرفع صور المنتجات)</li>
+                <li>Node.js / Python (لتطوير Cloud Functions)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-road"></i> خارطة الطريق التفصيلية لميزة السوق</h3>
+            <div class="roadmap-item">
+                <h4>المرحلة 1: تصميم الواجهة الأمامية لتصفح المنتجات (الأسبوع 1-2)</h4>
+                <p>تصميم شاشات تصفح المنتجات، صفحة تفاصيل المنتج، وسلة التسوق. بناء واجهة المستخدم الأساسية لعرض المنتجات.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 2: إعداد الواجهة الخلفية للمنتجات والطلبات (الأسبوع 3-4)</h4>
+                <p>إنشاء هياكل بيانات Firestore للمنتجات والبائعين والطلبات. دمج <code>cloud_firestore</code> و <code>firebase_storage</code>. تنفيذ وظائف إضافة المنتجات وتعديلها.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 3: دمج بوابة الدفع (الأسبوع 5-6)</h4>
+                <p>تكامل PayPal SDK في Flutter. تطوير Cloud Function لمعالجة المدفوعات الآمنة. اختبار شامل لعملية الدفع.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 4: لوحة تحكم البائع والتحسين (الأسبوع 7-8)</h4>
+                <p>تطوير واجهة لوحة تحكم البائع لإدارة المنتجات والطلبات. تنفيذ وظائف البحث والتصفية. تحسين الأداء وإجراء اختبارات شاملة.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

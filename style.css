@@ -1,0 +1,278 @@
+:root {
+    --primary-color: #2ecc71;
+    --secondary-color: #2c3e50;
+    --background-color: #f4f6f9;
+    --text-color: #333;
+    --sidebar-bg: #ffffff;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --border-radius: 10px;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    line-height: 1.8;
+    text-align: right;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: var(--sidebar-bg);
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    border-left: 1px solid #e0e0e0;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.sidebar h1 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.sidebar h1 .fa-leaf {
+    font-size: 1.8rem;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav li {
+    margin-bottom: 10px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #555;
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 500;
+}
+
+.sidebar nav a .fa-fw {
+    margin-left: 15px;
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar nav a:hover, .sidebar nav a.active {
+    background-color: #e8f5e9;
+    color: var(--primary-color);
+}
+
+.sidebar .sub-menu {
+    list-style: none;
+    padding-right: 35px;
+    margin-top: 5px;
+}
+
+.sidebar .sub-menu a {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+}
+
+.main-content {
+    margin-right: 260px;
+    padding: 40px;
+    width: calc(100% - 260px);
+    box-sizing: border-box;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+header h2 {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #777;
+}
+
+section {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 30px;
+    margin-bottom: 40px;
+    scroll-margin-top: 20px;
+}
+
+section h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-card {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 20px;
+    flex-direction: row-reverse; /* For RTL layout */
+}
+
+.feature-description {
+    flex: 2;
+}
+
+.feature-description h4 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.user-flow {
+    list-style-type: none;
+    padding-right: 0;
+}
+
+.user-flow li {
+    position: relative;
+    padding-right: 30px;
+    margin-bottom: 15px;
+}
+
+.user-flow li:before {
+    content: "\f00c";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+.mobile-mockup {
+    flex: 1;
+    background: #1e1e1e;
+    border-radius: 40px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    min-width: 280px;
+}
+
+.mobile-mockup .screen {
+    background: #f0f2f5;
+    border-radius: 25px;
+    padding: 20px;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #555;
+}
+
+.mobile-mockup .screen .fa-solid, .mobile-mockup .screen .fas {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.mobile-mockup .screen h5 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+}
+
+.mobile-mockup .screen p {
+    font-size: 0.9rem;
+}
+
+code {
+    background-color: #eef;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.tech-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.tech-item {
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.tech-item .fab, .tech-item .fas {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.tech-item h5 {
+    margin: 0;
+    color: var(--secondary-color);
+}
+
+.roadmap-item {
+    background-color: #f9f9f9;
+    border-left: 5px solid var(--primary-color);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: right;
+}
+
+.roadmap-item h4 {
+    color: var(--secondary-color);
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.roadmap-item p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+}
+
+.tools-list {
+    list-style-type: none;
+    padding-right: 0;
+}
+
+.tools-list li {
+    background-color: #e8f5e9;
+    color: var(--primary-color);
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 0.9rem;
+}

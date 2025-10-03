@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropCare (نبتة) | ملف المستخدم والألعاب</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1><i class="fas fa-leaf"></i> CropCare</h1>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="nav-link"><i class="fas fa-fw fa-info-circle"></i> نظرة عامة</a></li>
+                <li><a href="tech_stack.html" class="nav-link"><i class="fas fa-fw fa-cogs"></i> التقنيات المستخدمة</a></li>
+                <li>
+                    <a href="#" class="nav-link active"><i class="fas fa-fw fa-star"></i> الميزات الأساسية</a>
+                    <ul class="sub-menu">
+                        <li><a href="feature_ai_diagnosis.html" class="nav-link"><i class="fas fa-fw fa-camera"></i> التشخيص بالذكاء الاصطناعي</a></li>
+                        <li><a href="feature_community.html" class="nav-link"><i class="fas fa-fw fa-users"></i> منتدى المجتمع</a></li>
+                        <li><a href="feature_marketplace.html" class="nav-link"><i class="fas fa-fw fa-store"></i> السوق</a></li>
+                        <li><a href="feature_profile.html" class="nav-link active"><i class="fas fa-fw fa-user"></i> ملف المستخدم</a></li>
+                    </ul>
+                </li>
+                <li><a href="monetization.html" class="nav-link"><i class="fas fa-fw fa-credit-card"></i> تحقيق الدخل</a></li>
+                <li><a href="ui_ux.html" class="nav-link"><i class="fas fa-fw fa-palette"></i> مبادئ التصميم</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2>ملف المستخدم والألعاب</h2>
+            <p>مساحة شخصية لتتبع النشاط، بناء السمعة، وتحقيق الإنجازات</p>
+        </header>
+
+        <section>
+            <h3><i class="fas fa-lightbulb"></i> وصف الميزة</h3>
+            <p>
+                يوفر ملف المستخدم لوحة تحكم شخصية لكل مستخدم لعرض معلوماته الشخصية، وتاريخ نشاطه في التطبيق (مثل سجل الفحص، المنشورات، التعليقات، المشتريات). بالإضافة إلى ذلك، تتضمن هذه الميزة عناصر الألعاب (Gamification) مثل نظام السمعة والشارات لتشجيع التفاعل والمشاركة المستمرة في المجتمع.
+            </p>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-mobile-alt"></i> كيف ستعمل على الموبايل (تجربة المستخدم)</h3>
+            <p>
+                سيتم تصميم ملف المستخدم ليكون جذابًا بصريًا وسهل التنقل، مع عرض واضح للإنجازات والتقدم.
+            </p>
+            <h5>خطوات الاستخدام التفصيلية:</h5>
+            <ul class="user-flow">
+                <li><strong>الوصول إلى الملف الشخصي:</strong> يمكن للمستخدمين الوصول إلى ملفهم الشخصي من خلال أيقونة الملف الشخصي في شريط التنقل السفلي أو من قائمة جانبية.</li>
+                <li><strong>لوحة معلومات الملف الشخصي:</strong> ستعرض الشاشة الرئيسية للملف الشخصي صورة المستخدم، اسمه، نبذة عنه، ودرجة سمعته الحالية.</li>
+                <li><strong>الشارات والإنجازات:</strong> سيتم عرض الشارات التي حصل عليها المستخدم (مثل "خبير نباتات"، "مساهم نشط") بشكل بارز، مع إمكانية النقر عليها لعرض تفاصيل حول كيفية الحصول عليها.</li>
+                <li><strong>سجل النشاط:</strong> ستتوفر علامات تبويب أو أقسام منفصلة لعرض:
+                    <ul>
+                        <li><strong>سجل الفحص:</strong> قائمة بجميع النباتات التي قام المستخدم بفحصها ونتائج التشخيص.</li>
+                        <li><strong>منشوراتي:</strong> جميع المنشورات والتعليقات التي قام بها المستخدم في منتدى المجتمع.</li>
+                        <li><strong>مشترياتي/مبيعاتي:</strong> سجل المعاملات في السوق.</li>
+                    </ul>
+                </li>
+                <li><strong>الإعدادات:</strong> سيتمكن المستخدمون من تعديل معلومات ملفهم الشخصي، وتغيير صورة الملف الشخصي، وإدارة تفضيلات الإشعارات، وتغيير اللغة.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-cogs"></i> كيفية التنفيذ والأدوات المستخدمة</h3>
+            <p>
+                يتطلب تنفيذ ملف المستخدم والألعاب استخدام Firebase Firestore لتخزين بيانات المستخدم والنشاط، و Firebase Storage لصور الملفات الشخصية، و Cloud Functions لإدارة منطق السمعة والشارات.
+            </p>
+            <h5>التنفيذ:</h5>
+            <ul>
+                <li><strong>الواجهة الأمامية (Flutter):</strong>
+                    <ul>
+                        <li>بناء واجهات المستخدم للملف الشخصي، سجل النشاط، وشاشات الإعدادات باستخدام ودجات Flutter.</li>
+                        <li>استخدام <code>cloud_firestore</code> لجلب وعرض بيانات المستخدم، سجل الفحص، المنشورات، والطلبات.</li>
+                        <li>استخدام <code>firebase_storage</code> لتحميل وتخزين صور الملفات الشخصية.</li>
+                        <li>تطوير مكونات واجهة المستخدم لعرض الشارات ودرجة السمعة بشكل جذاب.</li>
+                    </ul>
+                </li>
+                <li><strong>الواجهة الخلفية (Firebase):</strong>
+                    <ul>
+                        <li><strong>Cloud Firestore:</strong> سيتم تخزين بيانات المستخدمين (الاسم، السيرة الذاتية، صورة الملف الشخصي)، سجلات الفحص، المنشورات، التعليقات، المشتريات، ودرجات السمعة.</li>
+                        <li><strong>Firebase Storage:</strong> لتخزين صور الملفات الشخصية.</li>
+                        <li><strong>Firebase Cloud Functions:</strong>
+                            <ul>
+                                <li>وظيفة لحساب وتحديث درجة سمعة المستخدم بناءً على نشاطه (مثل عدد المنشورات، الإعجابات، التشخيصات الناجحة).</li>
+                                <li>وظيفة لمنح الشارات تلقائيًا عند تحقيق شروط معينة (مثل إكمال 100 فحص، الحصول على 50 إعجاب).</li>
+                                <li>وظيفة لمزامنة بيانات النشاط من مختلف أقسام التطبيق إلى ملف المستخدم.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Flutter SDK</li>
+                <li>Firebase SDK (Firestore, Storage, Cloud Functions, Authentication)</li>
+                <li>حزم Flutter: <code>cloud_firestore</code>, <code>firebase_storage</code>, <code>image_picker</code> (لتغيير صورة الملف الشخصي)</li>
+                <li>Node.js / Python (لتطوير Cloud Functions)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-road"></i> خارطة الطريق التفصيلية لميزة ملف المستخدم والألعاب</h3>
+            <div class="roadmap-item">
+                <h4>المرحلة 1: تصميم الواجهة الأمامية للملف الشخصي الأساسي (الأسبوع 1-2)</h4>
+                <p>تصميم شاشة الملف الشخصي الأساسية لعرض المعلومات الشخصية وصورة الملف الشخصي. بناء واجهة المستخدم لعرض سجل الفحص والمنشورات.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 2: إعداد الواجهة الخلفية لبيانات المستخدم والنشاط (الأسبوع 3-4)</h4>
+                <p>إنشاء هياكل بيانات Firestore لملفات المستخدمين وسجلات النشاط. دمج <code>cloud_firestore</code> و <code>firebase_storage</code>. تنفيذ وظائف تحديث الملف الشخصي.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 3: تطوير نظام السمعة والشارات (الأسبوع 5-6)</h4>
+                <p>تطوير Cloud Functions لحساب السمعة ومنح الشارات. دمج عرض الشارات ودرجة السمعة في واجهة المستخدم. اختبار منطق الألعاب.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 4: الإعدادات والتحسين (الأسبوع 7-8)</h4>
+                <p>تطوير شاشات الإعدادات (تفضيلات الإشعارات، تغيير اللغة). تحسين أداء تحميل البيانات في الملف الشخصي. إجراء اختبارات شاملة لضمان تجربة مستخدم سلسة.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

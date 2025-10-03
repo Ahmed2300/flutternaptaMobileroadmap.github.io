@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropCare (نبتة) | مبادئ التصميم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1><i class="fas fa-leaf"></i> CropCare</h1>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="nav-link"><i class="fas fa-fw fa-info-circle"></i> نظرة عامة</a></li>
+                <li><a href="tech_stack.html" class="nav-link"><i class="fas fa-fw fa-cogs"></i> التقنيات المستخدمة</a></li>
+                <li>
+                    <a href="#" class="nav-link"><i class="fas fa-fw fa-star"></i> الميزات الأساسية</a>
+                    <ul class="sub-menu">
+                        <li><a href="feature_ai_diagnosis.html" class="nav-link"><i class="fas fa-fw fa-camera"></i> التشخيص بالذكاء الاصطناعي</a></li>
+                        <li><a href="feature_community.html" class="nav-link"><i class="fas fa-fw fa-users"></i> منتدى المجتمع</a></li>
+                        <li><a href="feature_marketplace.html" class="nav-link"><i class="fas fa-fw fa-store"></i> السوق</a></li>
+                        <li><a href="feature_profile.html" class="nav-link"><i class="fas fa-fw fa-user"></i> ملف المستخدم</a></li>
+                    </ul>
+                </li>
+                <li><a href="monetization.html" class="nav-link"><i class="fas fa-fw fa-credit-card"></i> تحقيق الدخل</a></li>
+                <li><a href="ui_ux.html" class="nav-link active"><i class="fas fa-fw fa-palette"></i> مبادئ التصميم</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2>مبادئ واجهة المستخدم وتجربة المستخدم (UI/UX)</h2>
+            <p>ضمان تجربة سلسة، بديهية، وجذابة بصريًا لمستخدمي CropCare</p>
+        </header>
+
+        <section>
+            <h3><i class="fas fa-lightbulb"></i> وصف المبادئ</h3>
+            <p>
+                تعتبر واجهة المستخدم (UI) وتجربة المستخدم (UX) حجر الزاوية في نجاح تطبيق CropCare. سنلتزم بمجموعة من المبادئ التوجيهية لضمان أن يكون التطبيق ليس فقط وظيفيًا، بل ممتعًا وسهل الاستخدام وجذابًا بصريًا لجميع المستخدمين، بغض النظر عن مستوى خبرتهم التقنية.
+            </p>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-paint-brush"></i> المبادئ الأساسية للتصميم</h3>
+            <h4>1. النظافة والبساطة (Clean & Minimalist)</h4>
+            <p>
+                سنركز على تصميم واجهة خالية من الفوضى، حيث تكون العناصر الأساسية واضحة ومباشرة. الهدف هو تقليل الحمل المعرفي على المستخدم وتمكينه من إنجاز المهام بكفاءة دون تشتيت الانتباه. سيتم استخدام مساحات بيضاء كافية وتخطيطات منظمة.
+            </p>
+            <h4>2. التنقل البديهي (Intuitive Navigation)</h4>
+            <p>
+                يجب أن يكون المستخدم قادرًا على فهم كيفية استخدام التطبيق والتنقل بين أقسامه دون الحاجة إلى تعليمات. سنستخدم أنماط تنقل قياسية ومعروفة في تطبيقات الجوال (مثل شريط التنقل السفلي، القوائم الجانبية) لضمان سهولة الوصول إلى الميزات الرئيسية.
+            </p>
+            <h4>3. التصميم الخاص بالمنصة (Platform-Specific Design)</h4>
+            <p>
+                على الرغم من أن Flutter يسمح بإنشاء واجهة مستخدم موحدة، إلا أننا سنحرص على احترام إرشادات التصميم الخاصة بكل من iOS (Cupertino) و Android (Material Design) حيثما كان ذلك مناسبًا. هذا يضمن أن يشعر التطبيق بأنه أصيل للمنصة التي يعمل عليها، مما يعزز ثقة المستخدم وراحته.
+            </p>
+            <h4>4. إمكانية الوصول (Accessibility)</h4>
+            <p>
+                سيكون التطبيق مصممًا ليكون قابلاً للاستخدام من قبل أكبر شريحة ممكنة من المستخدمين، بما في ذلك ذوي الاحتياجات الخاصة. سيشمل ذلك:
+            </p>
+            <ul>
+                <li><strong>تباين الألوان الكافي:</strong> لضمان سهولة القراءة لجميع المستخدمين.</li>
+                <li><strong>أحجام الخطوط الديناميكية:</strong> للسماح للمستخدمين بتعديل حجم النص حسب تفضيلاتهم.</li>
+                <li><strong>دعم قارئ الشاشة:</strong> توفير أوصاف نصية للعناصر المرئية لتمكين قارئات الشاشة.</li>
+                <li><strong>المناطق القابلة للنقر الكبيرة:</strong> لسهولة التفاعل.</li>
+            </ul>
+            <h4>5. التغذية الراجعة المرئية (Visual Feedback)</h4>
+            <p>
+                يجب أن يتلقى المستخدم تغذية راجعة فورية وواضحة لكل تفاعل يقوم به (مثل النقر على زر، إرسال نموذج). سيتم تحقيق ذلك من خلال الرسوم المتحركة الدقيقة، وتغييرات الحالة المرئية، ورسائل التأكيد.
+            </p>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-cogs"></i> كيفية التنفيذ والأدوات المستخدمة</h3>
+            <p>
+                سيتم تطبيق مبادئ UI/UX هذه من خلال عملية تصميم وتطوير متكررة، باستخدام أدوات وموارد Flutter المتاحة.
+            </p>
+            <h5>التنفيذ:</h5>
+            <ul>
+                <li><strong>مرحلة التصميم (Design Phase):</strong>
+                    <ul>
+                        <li><strong>Wireframing & Prototyping:</strong> إنشاء هياكل سلكية ونماذج أولية تفاعلية لتخطيط تدفقات المستخدم وتصميم الواجهة.</li>
+                        <li><strong>Design System:</strong> تطوير نظام تصميم موحد يتضمن لوحة الألوان، الخطوط، الأيقونات، ومكونات الواجهة القابلة لإعادة الاستخدام.</li>
+                        <li><strong>User Testing:</strong> إجراء اختبارات المستخدم المبكرة لجمع الملاحظات وتحسين التصميم.</li>
+                    </ul>
+                </li>
+                <li><strong>مرحلة التطوير (Development Phase - Flutter):</strong>
+                    <ul>
+                        <li><strong>ودجات Flutter:</strong> استخدام ودجات Flutter المدمجة (مثل <code>MaterialApp</code>, <code>CupertinoApp</code>, <code>Scaffold</code>, <code>AppBar</code>, <code>BottomNavigationBar</code>) لبناء الواجهة.</li>
+                        <li><strong>الودجات المخصصة:</strong> تطوير ودجات مخصصة قابلة لإعادة الاستخدام لضمان الاتساق في التصميم.</li>
+                        <li><strong>الرسوم المتحركة:</strong> استخدام إطار عمل الرسوم المتحركة في Flutter لإضافة انتقالات سلسة وتغذية راجعة مرئية.</li>
+                        <li><strong>التصميم المتجاوب:</strong> استخدام <code>MediaQuery</code> و <code>LayoutBuilder</code> لإنشاء تخطيطات تتكيف مع أحجام الشاشات المختلفة.</li>
+                        <li><strong>إمكانية الوصول:</strong> تطبيق ميزات إمكانية الوصول المضمنة في Flutter (مثل <code>Semantics</code>, <code>ExcludeSemantics</code>).</li>
+                    </ul>
+                </li>
+            </ul>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Figma / Adobe XD (للتصميم، Wireframing، Prototyping)</li>
+                <li>Flutter SDK</li>
+                <li>Visual Studio Code / Android Studio</li>
+                <li>Google Fonts (لاختيار الخطوط)</li>
+                <li>Font Awesome (للأيقونات)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-road"></i> خارطة الطريق التفصيلية لمبادئ التصميم</h3>
+            <div class="roadmap-item">
+                <h4>المرحلة 1: البحث وتحديد المتطلبات (الأسبوع 1-2)</h4>
+                <p>إجراء بحث عن المستخدمين، وتحليل المنافسين، وتحديد تدفقات المستخدم الرئيسية. إنشاء شخصيات المستخدم (User Personas) وسيناريوهات الاستخدام.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 2: Wireframing والنماذج الأولية (الأسبوع 3-4)</h4>
+                <p>إنشاء هياكل سلكية (Wireframes) لكل شاشة. تطوير نماذج أولية تفاعلية (Prototypes) باستخدام Figma أو Adobe XD. إجراء اختبارات قابلية الاستخدام المبكرة.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 3: تصميم الواجهة المرئية ونظام التصميم (الأسبوع 5-6)</h4>
+                <p>تطوير نظام تصميم كامل (Design System) يتضمن لوحة الألوان، الخطوط، الأيقونات، والمكونات. تصميم الواجهة المرئية النهائية لكل شاشة بناءً على المبادئ المحددة.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 4: التنفيذ في Flutter والتحسين (مستمر)</h4>
+                <p>تحويل التصميمات إلى كود Flutter. تطبيق مبادئ التصميم المتجاوب وإمكانية الوصول. إجراء اختبارات شاملة لواجهة المستخدم وتجربة المستخدم. جمع الملاحظات وتحسين التصميم بشكل متكرر.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

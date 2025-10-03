@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropCare (نبتة) | منتدى المجتمع</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1><i class="fas fa-leaf"></i> CropCare</h1>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="nav-link"><i class="fas fa-fw fa-info-circle"></i> نظرة عامة</a></li>
+                <li><a href="tech_stack.html" class="nav-link"><i class="fas fa-fw fa-cogs"></i> التقنيات المستخدمة</a></li>
+                <li>
+                    <a href="#" class="nav-link active"><i class="fas fa-fw fa-star"></i> الميزات الأساسية</a>
+                    <ul class="sub-menu">
+                        <li><a href="feature_ai_diagnosis.html" class="nav-link"><i class="fas fa-fw fa-camera"></i> التشخيص بالذكاء الاصطناعي</a></li>
+                        <li><a href="feature_community.html" class="nav-link active"><i class="fas fa-fw fa-users"></i> منتدى المجتمع</a></li>
+                        <li><a href="feature_marketplace.html" class="nav-link"><i class="fas fa-fw fa-store"></i> السوق</a></li>
+                        <li><a href="feature_profile.html" class="nav-link"><i class="fas fa-fw fa-user"></i> ملف المستخدم</a></li>
+                    </ul>
+                </li>
+                <li><a href="monetization.html" class="nav-link"><i class="fas fa-fw fa-credit-card"></i> تحقيق الدخل</a></li>
+                <li><a href="ui_ux.html" class="nav-link"><i class="fas fa-fw fa-palette"></i> مبادئ التصميم</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2>منتدى المجتمع</h2>
+            <p>منصة للتواصل وتبادل المعرفة بين المزارعين وهواة البستنة</p>
+        </header>
+
+        <section>
+            <h3><i class="fas fa-lightbulb"></i> وصف الميزة</h3>
+            <p>
+                يوفر منتدى المجتمع مساحة للمستخدمين لطرح الأسئلة، ومشاركة تجاربهم، وتقديم النصائح، والتفاعل مع بعضهم البعض حول كل ما يتعلق بالنباتات والزراعة. يمكن للمستخدمين إنشاء منشورات نصية أو مصورة، والتعليق على منشورات الآخرين، والإعجاب بها، ومتابعة المواضيع التي تهمهم.
+            </p>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-mobile-alt"></i> كيف ستعمل على الموبايل (تجربة المستخدم)</h3>
+            <p>
+                سيتم تصميم منتدى المجتمع ليكون سهل الاستخدام وجذابًا على أجهزة الموبايل، مع التركيز على التفاعل السلس والمحتوى المرئي.
+            </p>
+            <h5>خطوات الاستخدام التفصيلية:</h5>
+            <ul class="user-flow">
+                <li><strong>الوصول إلى المنتدى:</strong> يمكن للمستخدمين الوصول إلى المنتدى عبر علامة تبويب مخصصة في شريط التنقل السفلي.</li>
+                <li><strong>موجز المنشورات:</strong> ستعرض الشاشة الرئيسية للمنتدى موجزًا للمنشورات (Feed) مع إمكانية التمرير اللانهائي (Infinite Scrolling)، مرتبة حسب الأحدث أو الأكثر تفاعلاً.</li>
+                <li><strong>إنشاء منشور جديد:</strong> زر عائم (Floating Action Button - FAB) سيسمح للمستخدمين بإنشاء منشور جديد. يمكن أن يتضمن المنشور نصًا وصورًا متعددة (باستخدام <code>image_picker</code>).</li>
+                <li><strong>التفاعل مع المنشورات:</strong> يمكن للمستخدمين النقر على أي منشور لعرض التفاصيل الكاملة، بما في ذلك جميع التعليقات. يمكنهم الإعجاب بالمنشورات والتعليقات، وكتابة تعليقاتهم الخاصة.</li>
+                <li><strong>البحث والتصفية:</strong> ستتوفر وظائف البحث والتصفية للعثور على منشورات حول مواضيع محددة أو من مستخدمين معينين.</li>
+                <li><strong>الإشعارات:</strong> سيتلقى المستخدمون إشعارات فورية (Push Notifications) عند تلقي إعجابات أو تعليقات على منشوراتهم أو عندما يتم الرد على تعليقاتهم.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-cogs"></i> كيفية التنفيذ والأدوات المستخدمة</h3>
+            <p>
+                يتطلب تنفيذ منتدى المجتمع استخدام Firebase Firestore لتخزين البيانات، و Firebase Storage للصور، و Cloud Functions لإدارة الإشعارات.
+            </p>
+            <h5>التنفيذ:</h5>
+            <ul>
+                <li><strong>الواجهة الأمامية (Flutter):</strong>
+                    <ul>
+                        <li>بناء واجهة المستخدم للموجز، شاشة إنشاء المنشور، وشاشة تفاصيل المنشور باستخدام ودجات Flutter.</li>
+                        <li>استخدام <code>cloud_firestore</code> للاتصال بقاعدة البيانات واسترداد المنشورات والتعليقات.</li>
+                        <li>استخدام <code>firebase_storage</code> لتحميل الصور المرفقة بالمنشورات.</li>
+                        <li>تطبيق منطق التمرير اللانهائي لتحميل المنشورات تدريجيًا.</li>
+                        <li>استخدام حزم إدارة الحالة (مثل <code>provider</code> أو <code>bloc</code>) لإدارة بيانات المنتدى.</li>
+                    </ul>
+                </li>
+                <li><strong>الواجهة الخلفية (Firebase):</strong>
+                    <ul>
+                        <li><strong>Cloud Firestore:</strong> سيتم تخزين المنشورات والتعليقات والإعجابات في مجموعات (Collections) منفصلة. سيتم تصميم بنية البيانات لتسهيل الاستعلامات الفعالة.</li>
+                        <li><strong>Firebase Storage:</strong> لتخزين جميع الصور التي يرفعها المستخدمون في المنتدى.</li>
+                        <li><strong>Firebase Cloud Functions:</strong>
+                            <ul>
+                                <li>وظيفة لإنشاء إشعارات فورية عند إضافة تعليق جديد أو إعجاب بمنشور.</li>
+                                <li>وظيفة لمعالجة الصور بعد التحميل (مثل تغيير الحجم لصور المصغرات).</li>
+                                <li>وظيفة لإدارة نظام السمعة بناءً على التفاعلات في المنتدى.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Flutter SDK</li>
+                <li>Firebase SDK (Firestore, Storage, Cloud Functions, Messaging)</li>
+                <li>حزم Flutter: <code>cloud_firestore</code>, <code>firebase_storage</code>, <code>image_picker</code>, <code>firebase_messaging</code></li>
+                <li>Node.js / Python (لتطوير Cloud Functions)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-road"></i> خارطة الطريق التفصيلية لميزة منتدى المجتمع</h3>
+            <div class="roadmap-item">
+                <h4>المرحلة 1: تصميم الواجهة الأمامية للموجز وإنشاء المنشور (الأسبوع 1-2)</h4>
+                <p>تصميم شاشات موجز المنشورات، شاشة إنشاء منشور جديد، ودمج <code>image_picker</code>. بناء واجهة المستخدم الأساسية لعرض المنشورات.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 2: إعداد الواجهة الخلفية وتخزين البيانات (الأسبوع 3-4)</h4>
+                <p>إنشاء هياكل بيانات Firestore للمنشورات والتعليقات. دمج <code>cloud_firestore</code> و <code>firebase_storage</code> في التطبيق. تنفيذ وظائف إنشاء المنشورات وحفظها.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 3: التفاعل والإشعارات (الأسبوع 5-6)</h4>
+                <p>تطوير وظائف الإعجاب والتعليق. إعداد Firebase Cloud Functions لإرسال إشعارات فورية عند التفاعل مع المنشورات. دمج <code>firebase_messaging</code>.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 4: البحث والتصفية والتحسين (الأسبوع 7-8)</h4>
+                <p>تنفيذ وظائف البحث والتصفية للمنشورات. تحسين أداء التمرير اللانهائي. إجراء اختبارات شاملة لضمان الاستقرار وتجربة المستخدم.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

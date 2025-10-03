@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropCare (نبتة) | التقنيات المستخدمة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1><i class="fas fa-leaf"></i> CropCare</h1>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="nav-link"><i class="fas fa-fw fa-info-circle"></i> نظرة عامة</a></li>
+                <li><a href="tech_stack.html" class="nav-link active"><i class="fas fa-fw fa-cogs"></i> التقنيات المستخدمة</a></li>
+                <li>
+                    <a href="#" class="nav-link"><i class="fas fa-fw fa-star"></i> الميزات الأساسية</a>
+                    <ul class="sub-menu">
+                        <li><a href="feature_ai_diagnosis.html" class="nav-link"><i class="fas fa-fw fa-camera"></i> التشخيص بالذكاء الاصطناعي</a></li>
+                        <li><a href="feature_community.html" class="nav-link"><i class="fas fa-fw fa-users"></i> منتدى المجتمع</a></li>
+                        <li><a href="feature_marketplace.html" class="nav-link"><i class="fas fa-fw fa-store"></i> السوق</a></li>
+                        <li><a href="feature_profile.html" class="nav-link"><i class="fas fa-fw fa-user"></i> ملف المستخدم</a></li>
+                    </ul>
+                </li>
+                <li><a href="monetization.html" class="nav-link"><i class="fas fa-fw fa-credit-card"></i> تحقيق الدخل</a></li>
+                <li><a href="ui_ux.html" class="nav-link"><i class="fas fa-fw fa-palette"></i> مبادئ التصميم</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h2>التقنيات المستخدمة</h2>
+            <p>نظرة مفصلة على البنية التحتية التقنية لتطبيق CropCare</p>
+        </header>
+
+        <section>
+            <h3><i class="fas fa-mobile-alt"></i> الواجهة الأمامية (Frontend)</h3>
+            <h4>Flutter & Dart</h4>
+            <p>
+                سيتم تطوير واجهة المستخدم الأمامية لتطبيق CropCare باستخدام <strong>Flutter</strong>، وهو إطار عمل لواجهة المستخدم من Google لبناء تطبيقات مجمعة أصلاً ومتعددة المنصات من قاعدة بيانات واحدة. ستكون لغة البرمجة المستخدمة هي <strong>Dart</strong>.
+            </p>
+            <h5>لماذا Flutter؟</h5>
+            <ul>
+                <li><strong>تطوير سريع:</strong> ميزة Hot Reload و Hot Restart تسرع عملية التطوير.</li>
+                <li><strong>أداء أصلي:</strong> يقدم أداءً قريبًا من التطبيقات الأصلية بفضل تجميعه إلى كود ARM أصلي.</li>
+                <li><strong>واجهة مستخدم جميلة ومرنة:</strong> مجموعة غنية من الودجات القابلة للتخصيص.</li>
+                <li><strong>قاعدة كود واحدة:</strong> يقلل من الجهد والتكلفة لتطوير iOS و Android.</li>
+            </ul>
+            <h5>كيف سيتم التنفيذ:</h5>
+            <p>
+                سنستخدم Flutter لبناء جميع شاشات التطبيق، والتنقل، وإدارة الحالة. سيتم تصميم الواجهة لتكون متجاوبة وتتكيف مع أحجام الشاشات المختلفة، مع التركيز على تجربة المستخدم البديهية. سيتم استخدام حزم Flutter الرسمية والمجتمعية لإدارة الميزات مثل الكاميرا، ومعرض الصور، والتخزين المحلي.
+            </p>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Flutter SDK</li>
+                <li>Dart SDK</li>
+                <li>Visual Studio Code / Android Studio (بيئة التطوير المتكاملة)</li>
+                <li>Git (نظام التحكم في الإصدارات)</li>
+                <li>Pub (مدير الحزم لـ Dart/Flutter)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-server"></i> الواجهة الخلفية (Backend)</h3>
+            <h4>Firebase</h4>
+            <p>
+                سنعتمد على <strong>Firebase</strong> كحل شامل للواجهة الخلفية (BaaS - Backend-as-a-Service). سيوفر Firebase مجموعة من الخدمات الأساسية التي تدعم وظائف التطبيق.
+            </p>
+            <h5>خدمات Firebase المستخدمة:</h5>
+            <ul>
+                <li><strong>Firebase Authentication:</strong> لإدارة تسجيل المستخدمين وتسجيل الدخول والمصادقة.</li>
+                <li><strong>Cloud Firestore:</strong> قاعدة بيانات NoSQL مرنة وقابلة للتطوير لتخزين بيانات المستخدمين، المشاركات، المنتجات، سجلات الفحص، وغيرها.</li>
+                <li><strong>Firebase Storage:</strong> لتخزين صور النباتات التي يرفعها المستخدمون، وصور المنتجات، وصور الملفات الشخصية.</li>
+                <li><strong>Firebase Cloud Functions:</strong> لتشغيل منطق الواجهة الخلفية بدون خادم، مثل معالجة الصور للذكاء الاصطناعي، وإرسال الإشعارات، ومعالجة المدفوعات.</li>
+                <li><strong>Firebase Hosting:</strong> لاستضافة أي أجزاء ويب (مثل لوحات تحكم المسؤول أو صفحات الهبوط).</li>
+            </ul>
+            <h5>كيف سيتم التنفيذ:</h5>
+            <p>
+                سيتم دمج Firebase SDKs مباشرة في تطبيق Flutter. ستتفاعل وظائف Flutter مع خدمات Firebase المختلفة لإدارة البيانات والمصادقة والتخزين. سيتم كتابة Cloud Functions باستخدام Node.js أو Python لتوفير واجهات برمجة تطبيقات (APIs) آمنة وقابلة للتطوير للعمليات المعقدة.
+            </p>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Firebase SDKs (لـ Flutter)</li>
+                <li>Firebase CLI (لإدارة المشاريع ونشر الوظائف)</li>
+                <li>Node.js / Python (لتطوير Cloud Functions)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-brain"></i> الذكاء الاصطناعي (AI)</h3>
+            <h4>Gemini AI</h4>
+            <p>
+                سيكون <strong>Gemini AI</strong>، نموذج الذكاء الاصطناعي القوي من Google، هو المحرك الأساسي وراء ميزة تشخيص أمراض النباتات. سيتم تدريب النموذج على مجموعة بيانات واسعة من صور النباتات السليمة والمصابة لتوفير تشخيصات دقيقة.
+            </p>
+            <h5>كيف سيتم التنفيذ:</h5>
+            <p>
+                عندما يرفع المستخدم صورة نبات، سيتم إرسال الصورة إلى Cloud Function. ستقوم هذه الوظيفة بمعالجة الصورة وإرسالها إلى Gemini API لتحليلها. ستتم إعادة النتائج (اسم المرض، نسبة الثقة، التوصيات) إلى التطبيق وعرضها للمستخدم. سيتم تحسين العملية لتقليل زمن الاستجابة.
+            </p>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>Gemini API</li>
+                <li>Google Cloud Platform (لإدارة موارد الذكاء الاصطناعي)</li>
+                <li>Python (لتطوير منطق معالجة الصور والاتصال بـ Gemini API في Cloud Functions)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-credit-card"></i> المدفوعات</h3>
+            <h4>PayPal</h4>
+            <p>
+                سيتم دمج <strong>PayPal</strong> كبوابة دفع رئيسية لمعالجة الاشتراكات ومعاملات السوق، مما يوفر طريقة آمنة وموثوقة للمستخدمين لإجراء المدفوعات.
+            </p>
+            <h5>كيف سيتم التنفيذ:</h5>
+            <p>
+                سيتم استخدام PayPal SDK أو واجهات برمجة تطبيقات REST الخاصة بـ PayPal لمعالجة المدفوعات داخل التطبيق. سيتم التعامل مع منطق الدفع الحساس على الواجهة الخلفية (Cloud Functions) لضمان الأمان والامتثال. سيتمكن المستخدمون من ربط حسابات PayPal الخاصة بهم أو الدفع كضيوف.
+            </p>
+            <h5>الأدوات الرئيسية:</h5>
+            <ul class="tools-list">
+                <li>PayPal SDK (لـ Flutter)</li>
+                <li>PayPal REST APIs</li>
+                <li>Firebase Cloud Functions (لمعالجة المدفوعات الآمنة)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><i class="fas fa-road"></i> خارطة الطريق التقنية</h3>
+            <p>توضح خارطة الطريق التالية الخطوات الأساسية لإعداد وتكامل البنية التحتية التقنية:</p>
+            <div class="roadmap-item">
+                <h4>المرحلة 1: إعداد بيئة التطوير (الأسبوع 1)</h4>
+                <p>تثبيت Flutter SDK، Dart SDK، إعداد VS Code/Android Studio، وتهيئة مستودع Git.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 2: إعداد مشروع Firebase (الأسبوع 2)</h4>
+                <p>إنشاء مشروع Firebase، تمكين المصادقة، إعداد Cloud Firestore، وتكوين Firebase Storage.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 3: دمج Gemini AI (الأسبوع 3-4)</h4>
+                <p>الحصول على مفتاح Gemini API، تطوير Cloud Function لمعالجة الصور والاتصال بـ Gemini، واختبار التكامل.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 4: دمج PayPal (الأسبوع 5-6)</h4>
+                <p>إعداد حساب مطور PayPal، دمج PayPal SDK في Flutter، وتطوير Cloud Function لمعالجة المدفوعات.</p>
+            </div>
+            <div class="roadmap-item">
+                <h4>المرحلة 5: تحسين الأداء والأمان (مستمر)</h4>
+                <p>مراقبة أداء التطبيق والواجهة الخلفية، تطبيق أفضل ممارسات الأمان، وتحسين التكلفة.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
